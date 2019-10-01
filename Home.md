@@ -30,7 +30,7 @@ De plus, nous déploierons un site web et une application mobile qui permettra d
 
  
 ***
- **Aspects business** 
+**Aspects business** 
 
 
 Ainsi, notre projet se veut innovateur dans le domaine des infrastructures routières. En effet, certaines routes à forte fréquentation pourront être équipées de notre boitier qui automatiquement limitera la vitesse autorisée en fonction du taux de CO2 ou autres gaz néfastes.
@@ -43,7 +43,7 @@ De plus, un site web et une application permettront d’avoir un visuel de la po
 
  
 ***
-**Définition des aspects techniques **
+**Définition des aspects techniques**
 
 Website (apache 2)
 
@@ -75,7 +75,7 @@ Arduino nano/uno
 
  
 ***
-**User Stories (et technical tasks) **
+**User Stories (et technical tasks)**
 
 Le client doit pouvoir être informé du/de la : 
 
