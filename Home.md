@@ -11,6 +11,7 @@ Membres du groupe
 
 ***
 Rôles dans le groupe
+
 Scrum master : Tongres Cyril (change à chaque sprint)
 
 Product owner : David Aires
