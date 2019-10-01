@@ -1,7 +1,6 @@
 Nom du projet: GreenR
-
-Membres du groupe
 ***
+Membres du groupe
 * Aires David 
 * Allard Renaud
 * Azzouz Souhaib
@@ -10,17 +9,15 @@ Membres du groupe
 * Vanden Herrewegen Guillaume
 
 
-
-Rôles dans le groupe
 ***
+Rôles dans le groupe
 Scrum master : Tongres Cyril (change à chaque sprint)
 
 Product owner : David Aires
 
  
-
-Description du projet
 ***
+Description du projet
 Le but de ce projet est d'informer presque instantanément sur la qualité de l’air dans différents lieux dits grâce à notre GreenR. Les personnes vivantes à proximité de ces lieux pourront alors s’informer sur la qualité de l’air. De plus, ces données pourront aussi être utiles pour les communes, écoles, centre sportif et bien plus. 
 
 Par exemple, devant les écoles, aux heures d'entrées et de sorties des classes, l'affluence des voitures détériore grandement la qualité de l'air. Cet air contient divers gaz néfastes pour la santé, cela informerait donc les différents dirigeants sur les dangers afin de pouvoir prendre des décisions nécessaires à l’amélioration de l’air.
@@ -30,9 +27,9 @@ Notre objectif est donc de créer un boîtier pouvant mesurer la présence de di
 De plus, nous déploierons un site web et une application mobile qui permettra de visualiser le taux de gaz et d’avoir des graphiques précis sur l'évolution de la pollution.
 
  
-
- Aspects business 
 ***
+ Aspects business 
+
 
 Ainsi, notre projet se veut innovateur dans le domaine des infrastructures routières. En effet, certaines routes à forte fréquentation pourront être équipées de notre boitier qui automatiquement limitera la vitesse autorisée en fonction du taux de CO2 ou autres gaz néfastes.
 
@@ -43,10 +40,8 @@ De plus, un site web et une application permettront d’avoir un visuel de la po
  
 
  
-
-Définition des aspects techniques 
 ***
-
+Définition des aspects techniques 
 
 Website (apache 2)
 
@@ -97,9 +92,8 @@ Base de données qui permettra de stocker les mesures prises par le boîtier et 
 Site web permettant de choisir le boitier à analyser et ainsi afficher des moyennes et graphiques sur l’état de l’air de la zone.
 
  
-
-Liens vers nos espaces de travail
 ***
+Liens vers nos espaces de travail
 Git : https://github.com/David-Aires/GreenR
 
 Wiki : https://github.com/David-Aires/GreenR/wiki
