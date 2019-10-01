@@ -19,6 +19,7 @@ Product owner : David Aires
  
 ***
 Description du projet
+
 Le but de ce projet est d'informer presque instantanément sur la qualité de l’air dans différents lieux dits grâce à notre GreenR. Les personnes vivantes à proximité de ces lieux pourront alors s’informer sur la qualité de l’air. De plus, ces données pourront aussi être utiles pour les communes, écoles, centre sportif et bien plus. 
 
 Par exemple, devant les écoles, aux heures d'entrées et de sorties des classes, l'affluence des voitures détériore grandement la qualité de l'air. Cet air contient divers gaz néfastes pour la santé, cela informerait donc les différents dirigeants sur les dangers afin de pouvoir prendre des décisions nécessaires à l’amélioration de l’air.
@@ -73,9 +74,9 @@ NRF24L01+ 2.4GHz Antenna Wireless Transceiver Module
 Arduino nano/uno
 
  
-
-User Stories (et technical tasks) 
 ***
+User Stories (et technical tasks) 
+
 Le client doit pouvoir être informé du/de la : 
 
 Présence de gaz néfastes*
@@ -95,6 +96,7 @@ Site web permettant de choisir le boitier à analyser et ainsi afficher des moye
  
 ***
 Liens vers nos espaces de travail
+
 Git : https://github.com/David-Aires/GreenR
 
 Wiki : https://github.com/David-Aires/GreenR/wiki
