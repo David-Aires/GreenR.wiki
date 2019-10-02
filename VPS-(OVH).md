@@ -1,0 +1,1 @@
+deployer apache2 & mysql & DNS
