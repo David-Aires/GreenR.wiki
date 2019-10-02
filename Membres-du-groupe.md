@@ -1,9 +1,11 @@
-* Aires David
-* Allard Renaud
-* Azzouz Souhaib
-* Lebrun Quentin
-* Tongres Cyril
-* Vanden Herrewegen Guillaume
+* [Aires David](mailto:d.airespimentes@students.ephec.be)
+* [Allard Renaud](mailto:r.allard@students.ephec.be)
+* [Azzouz Souhaib](mailto:s.azzouz@students.ephec.be)
+* [Lebrun Quentin](mailto:q.lebrun@students.ephec.be)
+* [Tongres Cyril](mailto:c.tongres@students.ephec.be)
+* [Vanden Herrewegen Guillaume](mailto:g.vandenherrewegen@students.ephec.be)
+
+***
 
 **Rôles dans le groupe**
 
