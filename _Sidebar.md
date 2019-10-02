@@ -1,4 +1,4 @@
-# [Menu Principal](https://github.com/David-Aires/GreenR/wiki)
+# [Menu Principal](https://github.com/David-Aires/GreenR/wiki/GreenR)
 
 * [Description du Projet](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
 
@@ -34,7 +34,7 @@
 
 > Links:
 >>* [GitHub](https://github.com/David-Aires/GreenR)
->>* [WIKI](https://github.com/David-Aires/GreenR/wiki)
+>>* [WIKI](https://github.com/David-Aires/GreenR/wiki/GreenR)
 >>* [Trello Sprint 1](https://trello.com/b/E09Ck4QA/users-stories-sprint-1)
 >>* [Timesheet](https://clockify.me/timesheet)
 >>* [Document](https://moodle.ephec.be/mod/wiki/view.php?pageid=55)
