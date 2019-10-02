@@ -1,0 +1,3 @@
+Ainsi, notre projet se veut innovateur dans le domaine des infrastructures routières. En effet, certaines routes à forte fréquentation pourront être équipées de notre boitier qui automatiquement limitera la vitesse autorisée en fonction du taux de CO2 ou autres gaz néfastes.
+
+De plus, un site web et une application permettront d’avoir un visuel de la pollution dans une zone donnée. Ainsi tout utilisateur pourra s’informer sur l’état de sa commune ou route.
