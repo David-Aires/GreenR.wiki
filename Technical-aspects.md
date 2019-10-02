@@ -5,7 +5,7 @@
 5. [DNS](https://github.com/David-Aires/GreenR/wiki/DNS)
 6. [Arduino](https://github.com/David-Aires/GreenR/wiki/Arduino) 
 
-7. [Liste des composants électroniques :](https://github.com/David-Aires/GreenR/wiki/Composants) 
+7. [Liste des composants électroniques :](https://github.com/David-Aires/GreenR/wiki/Composants)
   * [MQ-135 gas sensor](https://github.com/David-Aires/GreenR/wiki/MQ-135-gas-sensor)
   * [DHT11](https://github.com/David-Aires/GreenR/wiki/DHT11)
  * [Afficheur LCD I2C 16x2](https://github.com/David-Aires/GreenR/wiki/Afficheur-LCD-I2C-16x2)
