@@ -1,12 +1,7 @@
-Le client doit pouvoir être informé du/de la : 
-
-Présence de gaz néfastes*
-
-Taux d'humidité*
-
-Température*
-
- 
+Le client doit pouvoir être informé du/de la :
+* Présence de gaz néfastes
+* Taux d'humidité
+* Température 
 
 Les utilisateurs de l'application mobile ont accès aux données principalement visuellement grâce à des graphiques mais des notifications pourront être ajoutées.
 
