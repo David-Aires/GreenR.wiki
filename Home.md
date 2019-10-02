@@ -92,17 +92,3 @@ Les utilisateurs de l'application mobile ont accès aux données principalement 
 Base de données qui permettra de stocker les mesures prises par le boîtier et les lieux où le boîtier est installé.
 
 Site web permettant de choisir le boitier à analyser et ainsi afficher des moyennes et graphiques sur l’état de l’air de la zone.
-
- 
-***
-**Liens vers nos espaces de travail**
-
-Git : https://github.com/David-Aires/GreenR
-
-Wiki : https://github.com/David-Aires/GreenR/wiki
-
-Timesheet : https://clockify.me/timesheet
-
-Trello : https://trello.com/greenr1
-
-Documents : https://moodle.ephec.be/mod/wiki/view.php?pageid=55
