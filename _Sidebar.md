@@ -19,9 +19,9 @@
 >>>* [NRF24L01+ 2.4GHz Antenna Wireless Transceiver Module](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
 >>>* [Arduino nano/uno](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
 
-* [User Stories](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
-
 * [Business Aspect](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
+
+* [User Stories](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
 
 >* [Contact](https://github.com/souhaib472/SysAd/wiki/Service-DNS)
 >>* [Aires David](mailto:d.airespimentes@students.ephec.be)
