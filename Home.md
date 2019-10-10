@@ -1,4 +1,4 @@
-# Nom du projet: *GreenR*
+# Nom du projet: *Green-R*
 
 >* [Membres du groupe](https://github.com/David-Aires/GreenR/wiki/Membres-du-groupe)
 
