@@ -15,3 +15,5 @@ Ainsi, lors des travaux, il devient facile d’insérer l’Arduino Nano sur une
 La programmation de l’Arduino Nano se fait exactement comme les autres avec l’IDE Arduino 1.7.8 ou avec des versions supérieures.
 
 L’Arduino Nano intègre toutes les fonctionnalités électroniques qui permettent de réaliser des travaux de programmation sans difficulté, mais aussi d’utiliser un microcontrôleur intégré. Pour cela, il est juste nécessaire de relier la carte à un PC à l’aide d’un câble USB.
+
+*Source: https://www.arduino-france.com/review/arduino-nano-avantages-inconvenients-utilisation-et-fonctionnement/*
