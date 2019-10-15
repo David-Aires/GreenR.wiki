@@ -10,4 +10,6 @@
 
  * [NRF24L01+ 2.4GHz Antenna Wireless Transceiver Module](https://github.com/David-Aires/GreenR/wiki/NRF24L01--2.4GHz-Antenna-Wireless-Transceiver-Module) 
 
- * [Arduino nano/uno](https://github.com/David-Aires/GreenR/wiki/Arduino-nano-uno)
+* [Arduino Uno](https://github.com/David-Aires/GreenR/wiki/Arduino-Uno)
+
+* [Arduino Nano](https://github.com/David-Aires/GreenR/wiki/Arduino-Nano)
