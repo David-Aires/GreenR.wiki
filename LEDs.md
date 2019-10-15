@@ -1,2 +1,4 @@
-*Explication*
-**led verte, led jaune, led rouge / led rgb**
+Pour notre projet, nous utilisons des LEDs de différentes couleurs:
+* Verte
+* Jaune
+* Rouge
