@@ -5,3 +5,7 @@ Par exemple, devant les écoles, aux heures d'entrées et de sorties des classes
 Notre objectif est donc de créer un boîtier pouvant mesurer la présence de divers gaz néfastes ainsi que la température et l’humidité de l'air influençant les mesures (la capture d'autres données intéressantes pour l'utilisateur pourra être ajoutée).
 
 De plus, nous déploierons un site web et une application mobile qui permettra de visualiser le taux de gaz et d’avoir des graphiques précis sur l'évolution de la pollution.
+
+### Création et choix du Logo :
+
+Nous avons opté pour un logo simple et épuré dans le but de ne pas choquer nos visiteurs lors de leurs visites sur notre site les mettant ainsi dans un état de sérénité. Nous montrons ainsi que nous montrons tout ce que nous faisons et gagnons la confiance des personnes visiteurs.
