@@ -8,5 +8,6 @@ Durant le travail nous nous sommes rendus compte qu'il serait intéressant que l
 
 React Native est un framework d'applications mobiles open source créé par Facebook. Il est utilisé pour développer des applications pour Android, iOS et UWP en permettant aux développeurs d’utiliser React avec les fonctionnalitées native de ces plateformes.
 
-*Source: https://fr.wikipedia.org/wiki/React_Native
+*Source: https://fr.wikipedia.org/wiki/React_Native*
+
 
