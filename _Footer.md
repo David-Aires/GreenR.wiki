@@ -14,6 +14,6 @@ Links:
 * [WIKI](https://github.com/David-Aires/GreenR/wiki)
 * [Trello Sprint 1](https://trello.com/b/E09Ck4QA/users-stories-sprint-1)
 * [Trello Sprint 2](https://trello.com/b/QS7FNlb7/users-stories-sprint-2-%F0%9F%94%A5-03-10-19-17-10-19)
-* [Treloo sprint 3](https://trello.com/b/TvGCWNP1/users-stories-sprint-3-%F0%9F%94%A5-17-10-19-07-11-19)
+* [Trello sprint 3](https://trello.com/b/TvGCWNP1/users-stories-sprint-3-%F0%9F%94%A5-17-10-19-07-11-19)
 * [Timesheet](https://clockify.me/timesheet)
 * [Document](https://moodle.ephec.be/mod/wiki/view.php?pageid=55)
