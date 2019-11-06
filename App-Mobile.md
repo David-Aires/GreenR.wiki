@@ -10,8 +10,9 @@ React Native est un framework d'applications mobiles open source créé par Face
 
 *Source: https://fr.wikipedia.org/wiki/React_Native*
 
-Nous avons décidé de passer sur React Native car de nombreuse application sont aujourd'hui développer à partir de ce framework. Il nous semblait aussi intéressant de mélanger nos connaissances en développent car React Native utilise du langage web mais en appliquant la structure de l'orienté objet. Le framework s'occupe de rendre le code compatible avec IOS et android ce qui évite de faire le développent pour les deux plateformes.
+Nous avons décidé de passer sur React Native car de nombreuses applications sont aujourd'hui développées à partir de ce framework. Il nous semblait aussi intéressant de mélanger nos connaissances en développement car React Native utilise du langage web mais en appliquant la structure de l'orienté objet. Le framework s'occupe de rendre le code compatible avec IOS et android ce qui évite de faire le développement pour les deux plateformes.
 
-La contre partie de ce changement est une perte de temps à apprendre a utilisé ce framework et a refaire ce qui avait déjà été fait pour l'application en Java. 
+La contrepartie de ce changement est une perte de temps à apprendre ce framework et à refaire ce qui avait déjà été fait pour l'application en Java.
+
 
 
