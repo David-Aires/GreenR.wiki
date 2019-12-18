@@ -24,11 +24,11 @@
 * [Business Aspect](https://github.com/David-Aires/GreenR/wiki/Business-Aspect)
 
 >* [Rapport](https://github.com/David-Aires/GreenR/wiki/Rapport)
->>* [Sprint Review 1](https://github.com/David-Aires/GreenR/wiki/Sprint-review-1)
->>* [Sprint Review 2](https://github.com/David-Aires/GreenR/wiki/Sprint-review-2)
->>* [Sprint Review 3](https://github.com/David-Aires/GreenR/wiki/Sprint-review-3)
->>* [Sprint Review 4](https://github.com/David-Aires/GreenR/wiki/Sprint-review-4)
->>* [Sprint Review 5](https://github.com/David-Aires/GreenR/wiki/Sprint-review-5)
+>>* [Sprint 1](https://github.com/David-Aires/GreenR/wiki/Sprint-1)
+>>* [Sprint 2](https://github.com/David-Aires/GreenR/wiki/Sprint-2)
+>>* [Sprint 3](https://github.com/David-Aires/GreenR/wiki/Sprint-3)
+>>* [Sprint 4](https://github.com/David-Aires/GreenR/wiki/Sprint-4)
+>>* [Sprint 5](https://github.com/David-Aires/GreenR/wiki/Sprint-5)
 
 
 
