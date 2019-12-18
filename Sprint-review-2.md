@@ -54,7 +54,7 @@ L’envoi de données fonctionne avec cette technologie. Nous attendons les autr
 
 
 
-Étapes toujours en cours de réalisation à la fin de sprint.
+### Étapes toujours en cours de réalisation à la fin de sprint.
 
 
 * #### Réalisation de l’app mobile
@@ -80,7 +80,7 @@ Map SDK de google a été choisi pour pouvoir afficher la positions des différe
 
 
 
-Explications de ce qui nous reste à mettre en place.
+### Explications de ce qui nous reste à mettre en place.
 
 * #### Récupérer les données de la DB et afficher sur l’app mobile 
 Comme expliqué au dessus il nous reste à mettre en place la récupération des données par l’application en java.
