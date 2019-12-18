@@ -5,7 +5,7 @@ Nous verrons ensemble les étapes réalisées durant ce sprint et où nous en so
 
 ## Avancement
 
-Étapes réalisées durant le sprint. 
+### Étapes réalisées durant le sprint. 
 
 * #### Récupération des données via le site web ou une api.
 Nous avons créé une API qui permet sur base de requêtes ULR d'afficher au format JSON les données de nos différentes mesures. Une page de tutoriel a également été créé pour pouvoir comprendre comment réaliser les différentes requêtes possibles. Nous avons réfléchis à quelles requêtes étaient nécessaires afin de pouvoir afficher les données pour un utilisateur externe à notre projet, mais également pour l'affichage des données sur l'application web et l'application mobile. L'API se base sur une page en php qui va se connecter à notre base de données et réaliser différentes requêtes SQL en fonction des paramètres rentrés dans l'URL. Nous avons également sécurisé l'API afin d'empêcher toute transaction dans notre base de données.
@@ -33,7 +33,7 @@ Une animation différente pour chaque mesure reprenant la dernière mesure prise
 
 De plus, dans la page d’humidité, il y a un espace dédié à la probabilité qui se base sur l’humidité et la température pour savoir s’il existe un risque de pluie, neige, verglas,... La page du taux de CO2 comprend également un tableau indiquant les taux nocifs pour la santé.
 
-Étapes toujours en cours de réalisation à la fin de sprint.
+### Étapes toujours en cours de réalisation à la fin de sprint.
 
 * #### Naviguer entre les fenêtres de l’app via un menu.
 
